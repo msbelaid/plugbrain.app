@@ -168,6 +168,10 @@ export default {
         who: 'user9484, on GitHub',
         href: 'https://github.com/msbelaid/PlugBrain/issues/134',
       },
+      {
+        text: "Very nice app :) and I love that it's open source",
+        who: 'Google Play review',
+      },
     ],
   },
   faq: {

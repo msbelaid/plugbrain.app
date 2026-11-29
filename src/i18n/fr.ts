@@ -175,6 +175,10 @@ export default {
         who: 'user9484, sur GitHub, traduit de l’anglais',
         href: 'https://github.com/msbelaid/PlugBrain/issues/134',
       },
+      {
+        text: 'Très bonne appli :) et j’adore qu’elle soit open source',
+        who: 'Avis sur Google Play, traduit de l’anglais',
+      },
     ],
   },
   faq: {
