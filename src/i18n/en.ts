@@ -257,7 +257,7 @@ export default {
   privacyPage: {
     title: 'Privacy policy',
     metaDescription: 'PlugBrain privacy policy: the app collects no personal data, needs no account, shows no ads and has no internet permission.',
-    updated: 'Last updated: November 4, 2026',
+    updated: 'Last updated: November 30, 2026',
     back: 'Back to home',
   },
   garden: {
