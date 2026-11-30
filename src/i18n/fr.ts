@@ -260,7 +260,7 @@ export default {
   privacyPage: {
     title: 'Politique de confidentialité',
     metaDescription: 'Politique de confidentialité de PlugBrain\u00a0: l’appli ne collecte aucune donnée personnelle, ne demande aucun compte, n’affiche aucune pub et n’a pas de permission Internet.',
-    updated: 'Dernière mise à jour\u00a0: 4\u00a0novembre 2026',
+    updated: 'Dernière mise à jour\u00a0: 30\u00a0novembre 2026',
     back: 'Retour à l’accueil',
   },
   garden: {
