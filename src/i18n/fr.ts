@@ -176,6 +176,10 @@ export default {
         href: 'https://github.com/msbelaid/PlugBrain/issues/134',
       },
       {
+        text: 'Bien ! Cette appli m’a vraiment empêché d’utiliser certaines applis, ou même de les ouvrir, parce que je ne voulais pas résoudre des calculs à chaque minute.',
+        who: 'Avis sur Google Play, traduit de l’anglais',
+      },
+      {
         text: 'Très bonne appli :) et j’adore qu’elle soit open source',
         who: 'Avis sur Google Play, traduit de l’anglais',
       },
