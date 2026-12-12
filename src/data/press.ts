@@ -150,7 +150,7 @@ That short pause is the point: it breaks the automatic reach for the phone and l
   quotesNote: 'From Mohammed-Said Belaid, the developer of PlugBrain.',
   quotes: [
     "I didn't want a total ban. Bans make you want to get around them. A small math problem gives you a few seconds to ask yourself: do I really need this app right now?",
-    'An app that helps you spend less time on your phone should never earn money from the time you spend on it. That is why PlugBrain has no ads, no account and no internet access.',
+    'An app that helps you spend less time on your phone should never earn money from the time you spend on your phone. That is why PlugBrain has no ads, no account and no internet access.',
     'PlugBrain started as a teaching example. Then people I had never met, from all over the world, began translating it, designing it and improving the code. It is not only my project anymore.',
   ],
   openQuote: '“',
@@ -266,7 +266,7 @@ Cette courte pause est tout l’intérêt : elle casse le geste automatique ver
   quotesNote: 'De Mohammed-Said Belaid, développeur de PlugBrain.',
   quotes: [
     'Je ne voulais pas d’une interdiction totale. L’interdiction donne envie de la contourner. Un petit calcul vous laisse quelques secondes pour vous demander : est-ce que j’ai vraiment besoin de cette application maintenant ?',
-    'Une application qui vous aide à passer moins de temps sur votre téléphone ne devrait jamais gagner d’argent grâce au temps que vous y passez. C’est pour cela que PlugBrain n’a ni publicité, ni compte, ni accès à internet.',
+    'Une application qui vous aide à passer moins de temps sur votre téléphone ne devrait jamais gagner d’argent grâce au temps que vous passez sur votre téléphone. C’est pour cela que PlugBrain n’a ni publicité, ni compte, ni accès à internet.',
     'PlugBrain a commencé comme un exemple de cours. Puis des gens que je n’avais jamais rencontrés, venus du monde entier, ont commencé à le traduire, à le dessiner et à améliorer le code. Ce n’est plus seulement mon projet.',
   ],
   openQuote: '« ',
@@ -378,7 +378,7 @@ const ar: PressCopy = {
   quotesNote: 'على لسان محمد السعيد بلعيد، مطور PlugBrain.',
   quotes: [
     'لم أرد منعا كليا، فالمنع يولد الرغبة في التجاوز. مسألة حسابية بسيطة تمنحك بضع ثوان لتسأل نفسك: هل أحتاج هذا التطبيق الآن؟',
-    'تطبيق يساعدك على قضاء وقت أقل أمام الشاشة لا ينبغي أن يكسب شيئا من بقائك أمامها. لهذا لا يعرض PlugBrain إعلانات، ولا يطلب حسابا، ولا يتصل بالإنترنت.',
+    'تطبيق يساعدك على قضاء وقت أقل على هاتفك لا ينبغي أن يكسب شيئا من الوقت الذي تقضيه على هاتفك. لهذا لا يعرض PlugBrain إعلانات، ولا يطلب حسابا، ولا يتصل بالإنترنت.',
     'بدأ PlugBrain مثالا للتعليم. ثم بدأ أشخاص لم ألتقهم يوما، من مختلف أنحاء العالم، يترجمونه ويصممونه ويحسنون شيفرته. لم يعد مشروعي وحدي.',
   ],
   openQuote: '«',
