@@ -29,5 +29,7 @@ const t = getStrings(Astro.currentLocale);
   blockquote { margin: 0; font-size: 19px; line-height: 1.5; letter-spacing: -0.005em; flex: 1; }
   figcaption { margin-top: 18px; font-size: 14px; color: var(--muted); font-weight: 500; }
   figcaption a { color: var(--muted); }
+  /* an odd last quote spans the full row, so the grid has no gap */
+  .quotes li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   @media (max-width: 800px) { .quotes { grid-template-columns: 1fr; } blockquote { font-size: 18px; } }
 </style>

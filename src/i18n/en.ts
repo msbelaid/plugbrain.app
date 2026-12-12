@@ -168,6 +168,14 @@ export default {
         who: 'user9484, on GitHub',
         href: 'https://github.com/msbelaid/PlugBrain/issues/134',
       },
+      {
+        text: "Good! This app actually kept me from using certain apps or from opening them because I didn't want to solve the equations every minute.",
+        who: 'Google Play review',
+      },
+      {
+        text: "Very nice app :) and I love that it's open source",
+        who: 'Google Play review',
+      },
     ],
   },
   faq: {
